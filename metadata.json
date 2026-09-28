@@ -1,0 +1,6 @@
+{
+  "name": "Moniepoint Loan Platform",
+  "description": "Fast, secure, and reliable digital lending platform with real-time loan limits, KYC, browser face verification, and comprehensive admin loan management.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

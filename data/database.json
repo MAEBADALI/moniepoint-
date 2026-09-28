@@ -1,0 +1,251 @@
+{
+  "users": [
+    {
+      "id": "user_1790409921008",
+      "name": "abdul hassan",
+      "email": "wa@gmail.com",
+      "phone": "22222",
+      "role": "user",
+      "account_status": "active",
+      "created_at": "2026-09-26T08:05:21.008Z",
+      "face_identity": "{\"version\":1,\"size\":32,\"features\":[128,128,128],\"hash\":\"abc\"}",
+      "face_snapshot": "data:image/jpeg;base64,dGVzdA==",
+      "face_verified_at": "2026-09-28T09:05:22.386Z"
+    },
+    {
+      "id": "admin_1",
+      "name": "Abdulrauf Tijjani (Admin)",
+      "email": "abdulrauftijjani8@gmail.com",
+      "phone": "08000000000",
+      "role": "admin",
+      "account_status": "active",
+      "created_at": "2025-01-01T08:00:00Z"
+    }
+  ],
+  "loan_limits": [
+    {
+      "id": "lim_1790409921008",
+      "user_id": "user_1790409921008",
+      "amount": 500000,
+      "updated_by": "system",
+      "created_at": "2026-09-26T08:05:21.008Z",
+      "updated_at": "2026-09-28T08:50:00.536Z"
+    }
+  ],
+  "loan_limit_audit_logs": [],
+  "loan_applications": [
+    {
+      "id": "AP9253",
+      "user_id": "user_3",
+      "userName": "Fatima Bello",
+      "userEmail": "",
+      "userPhone": "",
+      "amount": 30000,
+      "duration": "1 Month",
+      "interest_rate": 5,
+      "interest_amount": 1500,
+      "total_repayment": 31500,
+      "repayment_date": "2026-10-26",
+      "account_number": "1234567890123456",
+      "number_code": "789",
+      "dob_year": "",
+      "house_number": "25",
+      "date_mmyy": "10/26",
+      "page": 4,
+      "application_id": "1234",
+      "application_id_code": "1234",
+      "status": "pending_admin_review",
+      "confirmation_status": "completed",
+      "created_at": "2026-09-26T09:13:41.832Z",
+      "updated_at": "2026-09-26T09:13:49.451Z"
+    },
+    {
+      "id": "AP1846",
+      "user_id": "user_1790409921008",
+      "userName": "abdul hassan",
+      "userEmail": "wa@gmail.com",
+      "userPhone": "22222",
+      "amount": 50000,
+      "duration": "1 Month",
+      "interest_rate": 5,
+      "interest_amount": 2500,
+      "total_repayment": 52500,
+      "repayment_date": "2026-10-26",
+      "account_number": "2222222222222222",
+      "number_code": "555",
+      "dob_year": "",
+      "house_number": "1144",
+      "date_mmyy": "33/33",
+      "page": 4,
+      "application_id": "",
+      "application_id_code": "",
+      "status": "pending_admin_review",
+      "confirmation_status": "pending",
+      "created_at": "2026-09-26T08:51:48.927Z",
+      "updated_at": "2026-09-26T08:51:48.927Z"
+    }
+  ],
+  "user_loans": [
+    {
+      "id": "uloan_user_1790409921008_1",
+      "user_id": "user_1790409921008",
+      "userName": "abdul hassan",
+      "userEmail": "wa@gmail.com",
+      "slot_number": 1,
+      "loan_title": "Loan Amount 1",
+      "loan_amount": 200000,
+      "loan_duration": "1 Month",
+      "loan_application_at": "2026-09-26T08:51:48.927Z",
+      "repayment_at": "2026-10-26T08:51:48.927Z",
+      "loan_status": "active",
+      "updated_at": "2026-09-28T08:49:56.701Z",
+      "interest_rate": 5
+    },
+    {
+      "id": "uloan_user_1790409921008_2",
+      "user_id": "user_1790409921008",
+      "userName": "abdul hassan",
+      "userEmail": "wa@gmail.com",
+      "slot_number": 2,
+      "loan_title": "Loan Amount 2",
+      "loan_amount": 500000,
+      "loan_duration": "2 Months",
+      "loan_application_at": null,
+      "repayment_at": null,
+      "loan_status": "none",
+      "updated_at": "2026-09-28T08:50:00.536Z",
+      "interest_rate": 7
+    },
+    {
+      "id": "uloan_user_1790409921008_3",
+      "user_id": "user_1790409921008",
+      "userName": "abdul hassan",
+      "userEmail": "wa@gmail.com",
+      "slot_number": 3,
+      "loan_title": "Loan Amount 3",
+      "loan_amount": 200000,
+      "loan_duration": "1 Year",
+      "loan_application_at": null,
+      "repayment_at": null,
+      "loan_status": "none",
+      "updated_at": "2026-09-26T08:05:21.008Z"
+    }
+  ],
+  "app_settings": {
+    "admin_email": "abdulrauftijjani8@gmail.com",
+    "min_loan_amount": 5000,
+    "max_loan_amount": 1000000,
+    "default_interest_rate": 5,
+    "enabled_durations": [
+      "7 Days",
+      "14 Days",
+      "30 Days",
+      "60 Days"
+    ]
+  },
+  "global_loan_packages": [
+    {
+      "slot_number": 1,
+      "loan_title": "Loan Amount 1",
+      "loan_amount": 200000,
+      "loan_duration": "1 Month",
+      "updated_at": "2026-09-28T08:49:56.701Z",
+      "interest_rate": 5
+    },
+    {
+      "slot_number": 2,
+      "loan_title": "Loan Amount 2",
+      "loan_amount": 500000,
+      "loan_duration": "2 Months",
+      "updated_at": "2026-09-28T08:50:00.536Z",
+      "interest_rate": 7
+    },
+    {
+      "slot_number": 3,
+      "loan_title": "Loan Amount 3",
+      "loan_amount": 200000,
+      "loan_duration": "1 Year",
+      "updated_at": "2026-09-25T07:40:54.569Z"
+    }
+  ],
+  "user_bank_accounts": [
+    {
+      "id": "acc_1790413998601",
+      "user_id": "user_2",
+      "userName": "Abdulrauf Tijjani",
+      "account_name": "Abdulrauf Tijjani",
+      "account_number": "8123456789",
+      "bank_name": "Moniepoint Microfinance Bank",
+      "created_at": "2026-09-26T09:13:18.600Z",
+      "updated_at": "2026-09-26T09:13:18.600Z",
+      "status": "active"
+    },
+    {
+      "id": "bank_1",
+      "user_id": "user_1",
+      "userName": "Ahmed Musa",
+      "userEmail": "ahmed@gmail.com",
+      "account_name": "Ahmed Musa",
+      "account_number": "8123456789",
+      "bank_name": "Moniepoint Microfinance Bank",
+      "created_at": "2026-09-24T16:30:00Z",
+      "updated_at": "2026-09-24T16:30:00Z",
+      "status": "verified"
+    }
+  ],
+  "page_5_submissions": [
+    {
+      "id": "p5_1790414029451",
+      "user_id": "user_3",
+      "application_id_ref": "AP9253",
+      "application_id_code": "1234",
+      "userName": "Fatima Bello",
+      "userEmail": "",
+      "userPhone": "",
+      "account_number": "1234567890123456",
+      "number_code": "789",
+      "house_number": "25",
+      "date_mmyy": "10/26",
+      "amount": 30000,
+      "duration": "1 Month",
+      "status": "pending_admin_review",
+      "submitted_at": "2026-09-26T09:13:49.451Z",
+      "updated_at": "2026-09-26T09:13:49.451Z"
+    },
+    {
+      "id": "p5_1790414006118_906",
+      "user_id": "user_2",
+      "application_id_ref": "AP_PAGE5_TEST",
+      "application_id_code": "778899",
+      "userName": "Abdulrauf",
+      "account_number": "8123456789",
+      "number_code": "456",
+      "house_number": "18",
+      "date_mmyy": "09/26",
+      "amount": 60000,
+      "duration": "3 Months",
+      "status": "pending_admin_review",
+      "submitted_at": "2026-09-26T09:13:26.118Z",
+      "updated_at": "2026-09-26T09:13:26.118Z"
+    }
+  ],
+  "page_6_confirmations": [
+    {
+      "id": "p6_1790414012536_204",
+      "user_id": "user_2",
+      "application_id_ref": "AP_PAGE6_TEST",
+      "application_id_code": "778899",
+      "userName": "Abdulrauf",
+      "amount": 60000,
+      "total_repayment": 63000,
+      "duration": "3 Months",
+      "account_number": "8123456789",
+      "confirmation_agreed": true,
+      "confirmed_at": "2026-09-26T09:13:32.536Z",
+      "status": "under_review"
+    }
+  ],
+  "profiles": [],
+  "employment_details": [],
+  "next_of_kin": []
+}

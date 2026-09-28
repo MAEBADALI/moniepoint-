@@ -1,0 +1,120 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --primary-blue: #0066FF;
+    --secondary-blue: #0B5CFF;
+    --dark-blue: #102A72;
+    --text-secondary: #64748B;
+    --background: #F5F9FF;
+    --surface: #FFFFFF;
+    --border: #D9E6F7;
+    --success: #16A34A;
+    --warning: #F59E0B;
+    --error: #DC2626;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--background);
+    color: #1E293B;
+  }
+}
+
+.fintech-card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  box-shadow: 0 8px 30px rgba(0, 60, 150, 0.07);
+}
+
+.fintech-card-subtle {
+  background: #FFFFFF;
+  border-radius: 16px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 4px 20px rgba(0, 40, 120, 0.04);
+}
+
+.fintech-input {
+  height: 52px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: #FFFFFF;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.fintech-input.pl-12,
+input.fintech-input.pl-12 {
+  padding-left: 3rem !important;
+}
+
+.fintech-input.pr-12,
+input.fintech-input.pr-12 {
+  padding-right: 3rem !important;
+}
+
+.fintech-input:focus {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.15);
+}
+
+.fintech-btn-primary {
+  height: 52px;
+  border-radius: 14px;
+  font-weight: 700;
+  background-color: var(--primary-blue);
+  color: #FFFFFF;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.fintech-btn-primary:hover:not(:disabled) {
+  background-color: #0052cc;
+  box-shadow: 0 4px 14px rgba(0, 102, 255, 0.3);
+}
+
+.fintech-btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.fintech-btn-secondary {
+  height: 52px;
+  border-radius: 14px;
+  font-weight: 600;
+  background-color: #EFF6FF;
+  color: var(--primary-blue);
+  border: 1px solid #BFDBFE;
+  transition: all 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.fintech-btn-secondary:hover {
+  background-color: #DBEAFE;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
