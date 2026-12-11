@@ -227,8 +227,6 @@ export type UserScreen =
   | 'splash'
   | 'signup'
   | 'login'
-  | 'face_camera'
-  | 'face_success'
   | 'dashboard'
   | 'apply_loan'
   | 'user_details'

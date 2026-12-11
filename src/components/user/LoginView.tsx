@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { MoniepointLogo } from '../common/MoniepointLogo';
-import { ArrowLeft, Mail, Lock, Eye, EyeOff, AlertCircle, ShieldCheck } from 'lucide-react';
+import { ArrowLeft, Mail, Lock, Eye, EyeOff, AlertCircle } from 'lucide-react';
 import { ApiService } from '../../services/api';
 import { ADMIN_EMAIL } from '../../services/database';
 import { User } from '../../types';
@@ -48,16 +48,6 @@ export const LoginView: React.FC<LoginViewProps> = ({
     } finally {
       setLoading(false);
     }
-  };
-
-  const fillDemoAccount = (demoEmail: string) => {
-    setEmail(demoEmail);
-    if (demoEmail.toLowerCase() === ADMIN_EMAIL.toLowerCase()) {
-      setPassword('Maebadali');
-    } else {
-      setPassword('password123');
-    }
-    setError(null);
   };
 
   return (
@@ -151,53 +141,6 @@ export const LoginView: React.FC<LoginViewProps> = ({
             {loading ? 'Logging In...' : 'Login'}
           </button>
         </form>
-
-        {/* Quick Demo Logins for Instant Testing */}
-        <div className="mt-8 pt-6 border-t border-slate-200">
-          <p className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3 text-center">
-            One-Click Demo Logins
-          </p>
-          <div className="space-y-2">
-            <button
-              type="button"
-              onClick={() => fillDemoAccount(ADMIN_EMAIL)}
-              className="w-full p-2.5 bg-blue-50/70 hover:bg-blue-100/70 border border-blue-200 rounded-xl text-left flex items-center justify-between text-xs transition-colors"
-            >
-              <div className="flex items-center gap-2">
-                <ShieldCheck className="w-4 h-4 text-blue-600 shrink-0" />
-                <div>
-                  <span className="font-bold text-blue-900 block">Admin Account</span>
-                  <span className="text-blue-700/80">{ADMIN_EMAIL}</span>
-                </div>
-              </div>
-              <span className="font-semibold text-blue-600">Select →</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => fillDemoAccount('ahmed@gmail.com')}
-              className="w-full p-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl text-left flex items-center justify-between text-xs transition-colors"
-            >
-              <div>
-                <span className="font-bold text-slate-800 block">User Account (Ahmed Musa)</span>
-                <span className="text-slate-500">ahmed@gmail.com • Limit: ₦50,000</span>
-              </div>
-              <span className="font-semibold text-slate-600">Select →</span>
-            </button>
-
-            <button
-              type="button"
-              onClick={() => fillDemoAccount('abdulrauf@example.com')}
-              className="w-full p-2.5 bg-slate-50 hover:bg-slate-100 border border-slate-200 rounded-xl text-left flex items-center justify-between text-xs transition-colors"
-            >
-              <div>
-                <span className="font-bold text-slate-800 block">User Account (Abdulrauf)</span>
-                <span className="text-slate-500">abdulrauf@example.com • Limit: ₦20,000</span>
-              </div>
-              <span className="font-semibold text-slate-600">Select →</span>
-            </button>
-          </div>
-        </div>
       </div>
 
       {/* Footer */}

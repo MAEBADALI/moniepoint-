@@ -6,8 +6,6 @@ import { db, ADMIN_EMAIL } from './services/database';
 import { SplashView } from './components/user/SplashView';
 import { SignUpView } from './components/user/SignUpView';
 import { LoginView } from './components/user/LoginView';
-import { FaceVerificationView } from './components/user/FaceVerificationView';
-import { FaceSuccessView } from './components/user/FaceSuccessView';
 import { UserDashboardView } from './components/user/UserDashboardView';
 import { ApplyLoanView } from './components/user/ApplyLoanView';
 import { UserDetailsView } from './components/user/UserDetailsView';
@@ -24,8 +22,6 @@ type AppView =
   | 'splash'
   | 'signup'
   | 'login'
-  | 'face_camera'
-  | 'face_success'
   | 'user_dashboard'
   | 'apply_loan'
   | 'user_details'
@@ -68,11 +64,11 @@ export default function App() {
     }
   };
 
-  // Handler for successful signup: Proceed to face verification registration
+  // Handler for successful signup: Direct entry into dashboard
   const handleSignUpSuccess = (user: User, initialLimit: number) => {
     setCurrentUser(user);
     setUserLoanLimit(initialLimit);
-    setCurrentView('face_camera');
+    setCurrentView('user_dashboard');
   };
 
   const handleLogout = () => {
@@ -125,23 +121,7 @@ export default function App() {
         />
       )}
 
-      {/* Screen 4: Face Camera Verification (Signup Registration) */}
-      {currentView === 'face_camera' && (
-        <FaceVerificationView
-          user={currentUser}
-          onBack={() => setCurrentView('signup')}
-          onVerified={() => setCurrentView('face_success')}
-        />
-      )}
-
-      {/* Screen 5: Face Verified Successfully */}
-      {currentView === 'face_success' && (
-        <FaceSuccessView
-          onContinue={() => setCurrentView('user_dashboard')}
-        />
-      )}
-
-      {/* Screen 6: User Dashboard */}
+      {/* Screen 4: User Dashboard */}
       {currentView === 'user_dashboard' && currentUser && (
         <UserDashboardView
           user={currentUser}
